@@ -1,0 +1,11 @@
+{
+  "name": "FocusFlow Study Session Tracker",
+  "short_name": "FocusFlow",
+  "description": "A calm, private study space for focused sessions and steady progress.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#476b55",
+  "icons": [{"src":"public/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
+

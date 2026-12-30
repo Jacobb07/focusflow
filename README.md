@@ -22,6 +22,8 @@ A calm, responsive study session tracker built for the GDSC Web Development indu
 - Optional browser notifications when focus and break intervals end.
 - Light and dark themes.
 - Export session history to CSV.
+- A clear **Finish session** control to save focus early, with a small celebration for saved sessions and completed daily goals.
+- Colorful progress accents, animated chart bars, responsive timer glow, and hover feedback. Motion follows the device's reduced-motion preference.
 
 ## Run locally
 

@@ -63,6 +63,34 @@ FocusFlow has no account system or server. Subjects, preferences, and sessions a
 - Notifications: browser Notifications API; requires user permission.
 - External services and paid APIs: none.
 
+## Development notes
+
+### Decisions
+
+- **Plain HTML, CSS, and JavaScript:** The brief permits this stack, and it keeps the project easy to run and review without installing packages or configuring a backend.
+- **Browser-local storage:** Subjects, preferences, and session history stay in the user's browser. This meets the brief's local persistence requirement and avoids collecting personal study data on a server.
+- **CSS charts and animations:** The dashboard visuals use CSS and locally calculated session totals, so the app does not depend on a paid service or a charting API.
+- **Opt-in notifications:** The app asks for browser permission only when the user enables timer notifications.
+
+### Setup and implementation notes
+
+- Open `index.html` directly for the basic app, or serve the project folder with a static local server to test the web app in a browser.
+- No build command or package installation is needed.
+- GitHub Pages hosts the same static files from the repository. The app has no server-side component.
+
+### Challenges addressed
+
+- The Settings panel did not open correctly during an earlier version. The modal lookup was corrected and the deployed Settings control was checked again.
+- After visual updates, the page could show cached files. The asset version query was updated so browsers request the latest CSS and JavaScript.
+
+### Manual review checklist
+
+- Add, rename, recolor, and remove a subject.
+- Start, pause, resume, finish, and reset a focus session.
+- Refresh and confirm subjects, settings, and session history remain saved.
+- Check the dashboard and Insights page at desktop and mobile widths.
+- Enable notifications and confirm the browser permission prompt appears. Allow it, then let a focus or break interval finish to see the browser notification.
+
 ## GDSC requirement mapping
 
 | Brief requirement | FocusFlow implementation |
